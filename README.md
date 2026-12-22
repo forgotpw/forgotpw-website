@@ -173,7 +173,7 @@ The old YouTube embed (`x1QAvQasiZg`) is unavailable and has been removed. Doug 
 
 VillageMetrics uses a native HTML `<video>` with controls, `playsInline`, a poster, `preload="none"`, and a progressive-download MP4 served by S3/CloudFront (`assets.villagemetrics.com/videos/homepage-demo.mp4`). Use the same delivery method here. Rosa can initially serve `/videos/rosa-explainer-v1.mp4` from its existing website bucket and CloudFront distribution, without a new domain or a new hosting dependency. A separate `assets.rosa.bot` distribution is unnecessary for the first video.
 
-VillageMetrics tracks its 48 MB MP4 in its `static-assets` repository. Rosa's approximately 16.5 MB MP4 is also small enough to keep in ordinary Git. The website-ready copy is tracked under `src/videos/`, so a fresh checkout contains all required media and the manual deployment uploads it with the website. A separate unmodified master is retained locally in `../recovered-media/` and remains available in Google Drive.
+VillageMetrics tracks its 48 MB MP4 in its `static-assets` repository. Rosa's approximately 16.5 MB MP4 is also small enough to keep in ordinary Git. The website-ready copy is tracked under `src/videos/`, so a fresh checkout contains all required media and the manual deployment uploads it with the website. The unmodified master is in Google Drive.
 
 The player uses native controls, `playsinline`, `preload="none"`, a poster, and captions. It never autoplays. The confirmed original is `Rosa Try 2 Fiverr.mp4` from Google Drive (file `1fOPslsVcoo8aujPtXxo1RIficPnchEBX`).
 
