@@ -169,15 +169,27 @@ architecture, privacy limits, costs, retrieval commands, and release checks.
 
 ## Explainer video
 
-The old YouTube embed (`x1QAvQasiZg`) is unavailable and has been removed. Doug confirmed the recovered original. The homepage now uses a local MP4 source, ready to be delivered with the site.
+“Different passwords. One part to remember.” is a 76-second animated
+walkthrough. It shows how to save a different beginning for each site with
+Rosa and type one private ending from memory. Pagebud and Tunefox are
+fictional examples. The messages and forms use shortened replies and inactive
+links. All instructions appear on screen. The homepage includes a descriptive
+transcript and English captions for the original music and sound effects.
 
-VillageMetrics uses a native HTML `<video>` with controls, `playsInline`, a poster, `preload="none"`, and a progressive-download MP4 served by S3/CloudFront (`assets.villagemetrics.com/videos/homepage-demo.mp4`). Use the same delivery method here. Rosa can initially serve `/videos/rosa-explainer-v1.mp4` from its existing website bucket and CloudFront distribution, without a new domain or a new hosting dependency. A separate `assets.rosa.bot` distribution is unnecessary for the first video.
+Keep the native player, controls, inline playback and `preload="none"`. The
+1080p H.264/AAC MP4 has its index at the front for progressive playback.
+`src/videos/rosa-explainer-v1.mp4` is the existing public filename. The release
+script gives the movie, poster and captions new content-based URLs automatically.
+Update all three assets and the transcript together when changing the film.
 
-VillageMetrics tracks its 48 MB MP4 in its `static-assets` repository. Rosa's approximately 16.5 MB MP4 is also small enough to keep in ordinary Git. The website-ready copy is tracked under `src/videos/`, so a fresh checkout contains all required media and the manual deployment uploads it with the website. The unmodified master is in Google Drive.
+The [original Rosa homepage video](archive/original-rosa-homepage-video/original-rosa-homepage-video.mp4)
+is the exact cut that ran on the website before this update. Its matching
+poster and English captions are in the same folder, outside the published
+`src/` directory.
 
-The player uses native controls, `playsinline`, `preload="none"`, a poster, and captions. It never autoplays. The confirmed original is `Rosa Try 2 Fiverr.mp4` from Google Drive (file `1fOPslsVcoo8aujPtXxo1RIficPnchEBX`).
-
-The website cut removes the obsolete Alexa promotion at source timestamps **01:43.500–02:05.200**. The original is unchanged. English captions were transcribed locally and corrected against the source script and visible password examples.
+The earlier, unedited Fiverr source is
+[Rosa Try 2 Fiverr.mp4](https://drive.google.com/file/d/1fOPslsVcoo8aujPtXxo1RIficPnchEBX/view)
+in Google Drive. That original includes a retired Alexa segment.
 
 ## Ad greeting and received-text measurement
 

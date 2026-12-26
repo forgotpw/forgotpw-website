@@ -1329,12 +1329,22 @@ details[open] {
   aspect-ratio: 16/9;
   display: block;
 }
-.video-caption {
-  text-align: center;
-  font-size: 11px;
-  margin-top: 20px;
+.video-transcript {
+  max-width: 900px;
+  margin: 20px auto 0;
+}
+.video-transcript summary {
+  justify-content: center;
+  gap: 12px;
+}
+.video-transcript p {
+  max-width: 68ch;
+  margin-inline: auto;
+  font-size: 16px;
+  overflow-wrap: anywhere;
 }
 .video-section .section-heading {
+  text-wrap: balance;
   margin-bottom: 32px;
 }
 @media (min-width: 961px) and (max-width: 1050px) {
